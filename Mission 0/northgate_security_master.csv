@@ -1,0 +1,27 @@
+ticker,company_name,sector,exchange,currency,isin
+ARDS,Ardent Semiconductor Inc.,Information Technology,NASDAQ,USD,XS4319986044
+BRWL,Brightwater Logistics Corp.,Industrials,NYSE,USD,XS4192323708
+HXNT,Helixon Therapeutics Inc.,Health Care,NASDAQ,USD,XS9588495524
+KSTB,Kestrel Bancorp,Financials,NYSE,USD,XS2138770294
+NVRA,Novara Foods Company,Consumer Staples,NYSE,USD,XS9588495524
+QNTM,Quantellia Systems Inc.,Informaton Technology,NASDAQ,USD,XS6816722046
+PLDN,Palladian Energy Corp.,Energy,NYSE,USD,XS4605642042
+TRVX,Travix Media Group,Communication Services,NASDAQ,USD,XS8038651772
+CWR.L,Caldwell & Wren plc,Consumer Discretionary,LSE,GBP,XS7707812201
+ASHM.L,Ashmoor Resources plc,Materials,LSE,GBP,XS1057882154
+BRNT.L,Barnett Utilities plc,Utilities,LSE,GBP,XS8742358653
+VLR.PA,Valiere SA,Consumer Discretionary,Euronext Paris,EUR,XS5632359324
+KRN.DE,Kronwald AG,Industrials,XETRA,EUR,XS6338070761
+LUM.PA,Lumiere Sante SA,Health Care,Euronext Paris,EUR,XS9499409901
+HKSI.T,Hokusai Industrial Co.,Industrials,TSE,JPY,XS9645161840
+TKMR.T,Takemura Robotics Corp.,Information Technology,TSE,JPY,XS5838156391
+SNZU.T,Shinzo Marine Holdings,Industirals,TSE,JPY,XS4484191852
+LNTG.HK,Lantang Holdings Ltd.,Financials,HKEX,HKD,XS2908494657
+WYRA.HK,Weiyuan Realty Group,Real Estate,HKEX,HKD,XS5877704706
+NDRA.AX,Nadira Mining Ltd.,Materials,ASX,AUD,XS6883468640
+FNSK.ST,Fennoskand AB,Industrials,Nasdaq Stockholm,SEK,XS1628203069
+HELV.SW,Helvetia Privatbank AG,Financials,SIX,CHF,XS3300393685
+MPLE.TO,Maplecore Software Inc.,Information Technology,TSX,CAD,XS1135680844
+SGRA.SI,Singra Marine Ltd.,Industrials,SGX,SGD,XS4629577028
+ORYN.JO,Oryn Platinum Holdings,Materials,JSE,ZAR,XS6156497072
+VELM.L,Velmont Group plc (delisted 2020),Financials,LSE,GBP,XS4402318876

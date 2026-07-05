@@ -1,0 +1,61 @@
+snippet_id,text,desk_label
+ER-001,Kestrel Bancorp raised its full-year guidance after a third consecutive quarter of margin expansion.,positive
+ER-002,"Ardent Semiconductor's backlog grew 40% year over year, with lead times extending on strong demand.",positive
+ER-003,The board authorized a $2bn buyback alongside a 12% dividend increase.,positive
+ER-004,Novara Foods beat on both lines and raised the low end of its guidance range.,positive
+ER-005,"The issuer was upgraded two notches, with the agency citing sustained deleveraging.",positive
+ER-006,Palladian Energy posted record free cash flow and cut net debt by a third.,positive
+ER-007,Same-store sales accelerated for the fourth straight quarter.,positive
+ER-008,The company signed a multi-year supply agreement covering roughly 30% of forecast output.,positive
+ER-009,Management guided above consensus for the sixth consecutive quarter.,positive
+ER-010,Churn fell to an all-time low as net revenue retention topped 120%.,positive
+ER-011,"The regulator approved the merger without remedies, removing the last closing condition.",positive
+ER-012,Gross margin expanded 300 basis points on favorable product mix.,positive
+ER-013,Subscription revenue now covers the entire fixed cost base of the business.,positive
+ER-014,The firm exited the quarter with net cash and no debt maturities before 2031.,positive
+ER-015,Utilization rates returned to pre-pandemic highs across all three hubs.,positive
+ER-016,The auditor flagged a material weakness in internal controls over revenue recognition.,negative
+ER-017,Helixon's lead candidate missed its primary endpoint in the Phase III trial.,negative
+ER-018,"The company drew down its revolving credit facility in full, citing near-term liquidity needs.",negative
+ER-019,Guidance was withdrawn amid what management called unprecedented demand uncertainty.,negative
+ER-020,The CFO resigned effective immediately; no successor was named.,negative
+ER-021,Days sales outstanding rose for the fifth straight quarter as receivables ballooned.,negative
+ER-022,The dividend was suspended to preserve cash.,negative
+ER-023,A key customer representing 28% of revenue declined to renew its contract.,negative
+ER-024,The company disclosed a subpoena from the securities regulator relating to segment reporting.,negative
+ER-025,Covenant headroom narrowed to under 5% of EBITDA at quarter end.,negative
+ER-026,Inventory grew twice as fast as sales for the second consecutive quarter.,negative
+ER-027,The firm took a $1.4bn impairment on its 2021 acquisition.,negative
+ER-028,Realized pricing fell 9% year over year as capacity additions outpaced demand.,negative
+ER-029,Free cash flow turned negative despite record reported earnings.,negative
+ER-030,"The company missed consensus on revenue, earnings, and margins, and guided below for the full year.",negative
+ER-031,The company will report second-quarter results on 14 August before the market opens.,neutral
+ER-032,Shares will begin trading ex-dividend on Tuesday.,neutral
+ER-033,The annual general meeting has been relocated to the Frankfurt office.,neutral
+ER-034,Management will present at the global industrials conference next month.,neutral
+ER-035,The company completed its previously announced two-for-one stock split.,neutral
+ER-036,The bond was priced at par with a coupon of 5.125%.,neutral
+ER-037,Quarterly revenue was in line with the company's prior guidance.,neutral
+ER-038,The company reiterated its full-year outlook.,neutral
+ER-039,Trading volume was roughly in line with the 90-day average.,neutral
+ER-040,"The company transferred its listing to the main board, as previously announced.",neutral
+ER-041,Prior-period figures were reclassified to present the divested unit as discontinued operations.,neutral
+ER-042,"The fiscal year end will change from June to December, effective next year.",neutral
+ER-043,Segment disclosures were expanded from four to six reporting units.,neutral
+ER-044,The company priced its previously announced secondary offering at $48 per share.,neutral
+ER-045,A webcast replay of the earnings call will be available for thirty days.,neutral
+ER-046,"Revenue beat expectations, but the entire upside came from a one-time licensing settlement.",mixed
+ER-047,"The company narrowed its quarterly loss, though cash burn accelerated.",mixed
+ER-048,Margins hit a record even as order intake fell 18%.,mixed
+ER-049,Guidance was raised on earnings but cut on revenue.,mixed
+ER-050,"The buyback was doubled, funded by new borrowing at 9%.",mixed
+ER-051,"Headline earnings beat consensus; excluding the one-off tax credit, they missed.",mixed
+ER-052,"Deliveries rose 30%, driven almost entirely by aggressive discounting.",mixed
+ER-053,"The dividend was maintained, but covered only 60% by free cash flow.",mixed
+ER-054,"Backlog reached a record high, while book-to-bill slipped below one.",mixed
+ER-055,"The company beat its own guidance, which it had lowered twice during the quarter.",mixed
+ER-056,"Customer churn improved, though average contract value declined 12%.",mixed
+ER-057,"The refinancing extended maturities to 2032, at a coupon 350 basis points higher.",mixed
+ER-058,The new plant came online ahead of schedule but 40% above budget.,mixed
+ER-059,"Cost cuts delivered the margin target, achieved largely through reductions in R&D.",mixed
+ER-060,Net income doubled on the divestiture gain; operating income was flat.,mixed
